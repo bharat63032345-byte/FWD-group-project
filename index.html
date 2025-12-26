@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Virtual Career Fair Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Virtual Career Fair & Networking Platform</h1>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>User Registration</h2>
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="email" id="email" placeholder="Enter Email">
+        <button onclick="registerUser()">Register</button>
+        <p id="regMsg"></p>
+    </div>
+
+    <div class="card">
+        <h2>Career Fair Schedule</h2>
+        <p><b>Tech Career Fair 2025</b></p>
+        <p>Date: 20 Feb 2025</p>
+        <p>Time: 10 AM – 4 PM</p>
+    </div>
+
+    <div class="card">
+        <h2>Company Booths</h2>
+        <ul>
+            <li>Google – Software Engineer</li>
+            <li>Amazon – Cloud Engineer</li>
+            <li>Infosys – Java Developer</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Resume Submission</h2>
+
+        <select id="companySelect">
+            <option value="">Select Company</option>
+            <option value="Google">Google</option>
+            <option value="Amazon">Amazon</option>
+            <option value="Infosys">Infosys</option>
+        </select>
+
+        <input type="file" id="resume">
+        <button onclick="submitResume()">Submit Resume</button>
+        <p id="resumeMsg"></p>
+    </div>
+
+    <div class="card">
+        <h2>Live Chat with Company</h2>
+
+        <select id="chatCompany">
+            <option value="">Select Company</option>
+            <option value="Google">Google</option>
+            <option value="Amazon">Amazon</option>
+            <option value="Infosys">Infosys</option>
+        </select>
+
+        <div class="chat-box" id="chatBox"></div>
+        <input type="text" id="chatInput" placeholder="Type your message">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
